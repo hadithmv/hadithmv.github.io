@@ -255,8 +255,9 @@ Graphics: AMD Granite Ridge - Internal GPU [GIGABYTE]
 AMD Radeon, 2048 MB DDR5 SDRAM
 Drive: Samsung SSD 9100 PRO 2TB, 1953.5 GB, NVMe
 
-Logitech MX Vertical Ergonomic Wireless Mouse
+Tecware Fusion Air M2 Case
 Acer SA322QK Monitor
+Logitech MX Vertical Ergonomic Wireless Mouse
 Aula F75 Keyboard
 
 <!-- Canon PIXMA MegaTank G3010 All-in-One Wireless Ink Tank Colour Printer -->
