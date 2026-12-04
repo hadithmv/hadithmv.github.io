@@ -255,7 +255,11 @@ Graphics: AMD Granite Ridge - Internal GPU [GIGABYTE]
 AMD Radeon, 2048 MB DDR5 SDRAM
 Drive: Samsung SSD 9100 PRO 2TB, 1953.5 GB, NVMe
 
+Thermalright Phantom Spirit 120SE Cooler
 Tecware Fusion Air M2 Case
+Thermaltake Toughpower GT 1000W PSU (at the top towards the front)
+5 Fans (2x at the top towards back, 1x rear towards top, 2x bottom towards back)
+
 Acer SA322QK Monitor
 Logitech MX Vertical Ergonomic Wireless Mouse
 Aula F75 Keyboard
