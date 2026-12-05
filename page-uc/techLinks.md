@@ -481,7 +481,7 @@ Ultrasurf: This is quite old-school. If you need a proxy for privacy/bypassing, 
 
 - cateogrize work chat groups
 - save staff phone numbers
-  - get them by cross matching from: hr system, email (export), teams, chat groups (whatsapp web contact export extension), telegram, viber, truecaller, etc.
+  - get them by cross matching from: hr system, email (export), teams, dhiraagu e-directory, chat groups (whatsapp web contact export extension), telegram, viber, truecaller, etc.
     - note that for WA there are a lot of demo extensions, get a full one
 - add them as new created contacts in google contacts web
 
