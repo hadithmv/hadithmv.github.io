@@ -479,7 +479,7 @@ Ultrasurf: This is quite old-school. If you need a proxy for privacy/bypassing, 
 
 - learn floors, places
 
-- cateogrize work chat groups
+- categorize work chat groups
 - save staff phone numbers
   - get them by cross matching from: hr system, email (export), teams, dhiraagu e-directory, chat groups (whatsapp web contact export extension), telegram, viber, truecaller, etc.
     - note that for WA there are a lot of demo extensions, get a full one
@@ -494,7 +494,7 @@ Ultrasurf: This is quite old-school. If you need a proxy for privacy/bypassing, 
 - pin explorer folders: work files and software
 
 - clean out and setup physical workspace: cable management, extra monitor, big and small marker, pens, pencil, books, pen holder, stapler, staples, staple remover, scissor, cutter, tape, file holder, bag, plastic bags
-- personal peripherals: phone charge and cable, phone stand, water bottle, herbal inhaler, small comb, meds, perfume
+- personal peripherals: mousepad, phone charge and cable, phone stand, water bottle, herbal inhaler, small comb, meds, perfume
 
 - Outlook
   - file, settings
