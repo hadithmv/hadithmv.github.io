@@ -733,6 +733,10 @@ Windsurf (User)
 WizTree v4.31
 جامع خادم الحرمين الشريفين الملك عبد الله بن عبد العزيز للسنة النبوية المطهرة
 مصحف المدينة النبوية للنشر الحاسوبي
+FastCopy
+TeraCopy
+DBngin
+DBeaver
 
 <!-- below are some programs that do not appear on the list above, so kept them here seperately -->
 
@@ -821,6 +825,14 @@ ShareX
 - alldup
   - options, general, unicode text support: on
   - search method, find duplicate on basis of: file name
+
+- teracopy
+  - options, verify files after transfer: on
+
+- fastcopy
+  - options, main settings
+    - estimate finishtime: on
+    - verify: on
 
 - android studio
   - open folder of project
