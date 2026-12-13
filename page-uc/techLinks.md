@@ -826,13 +826,13 @@ ShareX
   - options, general, unicode text support: on
   - search method, find duplicate on basis of: file name
 
-- teracopy
+<!-- - teracopy
   - options, verify files after transfer: on
 
 - fastcopy
   - options, main settings
     - estimate finishtime: on
-    - verify: on
+    - verify: on -->
 
 - android studio
   - open folder of project
