@@ -828,6 +828,7 @@ ShareX
 
 <!-- - teracopy
   - options, verify files after transfer: on
+  - preferences, register copy handler: off
 
 - fastcopy
   - options, main settings
