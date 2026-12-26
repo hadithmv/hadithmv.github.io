@@ -74,7 +74,7 @@ from importlib.metadata import version as _pkg_version
 FONTTOOLS_VERSION = _pkg_version("fonttools")
 
 ROOT = Path(__file__).resolve().parent.parent
-BASE = "merged-400"
+BASE = "merged-400-v2"
 # The FULL font lives in the ingredient drawer (src/font/) — committed once,
 # never overwritten. The tool always carves from here.
 SRC_FULL2 = ROOT / "src" / "font" / (BASE + ".woff2")  # canonical source (CFF)
@@ -235,8 +235,8 @@ def write_report(ts, sha, cps, n_files, bc, already, out, results, times):
         "",
         "| File | Size (KB) |",
         "|---|---|",
-        "| `src/font/merged-400.woff2` | %s |" % kb(SRC_FULL2.stat().st_size),
-        "| `src/font/merged-400.woff` | %s |" % kb(SRC_FULLW.stat().st_size),
+        "| `src/font/merged-400-v2.woff2` | %s |" % kb(SRC_FULL2.stat().st_size),
+        "| `src/font/merged-400-v2.woff` | %s |" % kb(SRC_FULLW.stat().st_size),
         "",
         "## Corpus (scan sources: data CSV/JSON, notes md, src html/js/css)",
         "",
@@ -249,9 +249,9 @@ def write_report(ts, sha, cps, n_files, bc, already, out, results, times):
         "",
         "| Flavor | Full (KB) | Subset (KB) | Saved |",
         "|---|---|---|---|",
-        "| dist/font/merged-400.woff2 | %s | %s | %.1f%% |"
+        "| dist/font/merged-400-v2.woff2 | %s | %s | %.1f%% |"
         % (kb(SRC_FULL2.stat().st_size), kb(out["woff2"]), (1 - out["woff2"] / SRC_FULL2.stat().st_size) * 100),
-        "| dist/font/merged-400.woff | %s | %s | %.1f%% |"
+        "| dist/font/merged-400-v2.woff | %s | %s | %.1f%% |"
         % (kb(SRC_FULLW.stat().st_size), kb(out["woff"]), (1 - out["woff"] / SRC_FULLW.stat().st_size) * 100),
         "",
         "| Codepoints | Glyphs | Lost vs source |",
@@ -350,7 +350,7 @@ def main():
     # the archived src/ font is the one and only full original.
     if len(original_cmap) < len(cps):
         print("ERROR: %s is already a subset (cmap %d < corpus %d)." % (SRC_FULL2, len(original_cmap), len(cps)))
-        print("Restore the full original first:  git checkout HEAD -- src/font/merged-400.woff2 src/font/merged-400.woff")
+        print("Restore the full original first:  git checkout HEAD -- src/font/merged-400-v2.woff2 src/font/merged-400-v2.woff")
         sys.exit(1)
 
     out = subset_font(cps)

@@ -91,9 +91,9 @@ const STRINGS = {
   searchHelpRegexName: { dv: "ރެޖެކްސް", en: "Regex Pattern", ar: "نمط" },
   // both quote styles — the example pair teaches the same two forms
   searchHelpPhraseTerm: {
-    dv: '" " ނުވަތަ \' \'',
-    en: '" " or \' \'',
-    ar: '" " أو \' \'',
+    dv: "\" \" ނުވަތަ ' '",
+    en: "\" \" or ' '",
+    ar: "\" \" أو ' '",
   },
   searchHelpPhraseMean: {
     dv: "މި އަކުރުތައް، މި ތަރުތީބުގައި، އެއް އިބާރާތެއްގައި ހޯދާ",
@@ -377,9 +377,9 @@ const STRINGS = {
 
   // ── Footer / meta ──
   appVersion: {
-    dv: "v6.9.85 (Web)",
-    en: "v6.9.85 (Web)",
-    ar: "v6.9.85 (Web)",
+    dv: "v7 (Web)",
+    en: "v7 (Web)",
+    ar: "v7 (Web)",
   },
   appCredit: {
     dv: "ހަދާފައިވަނީ: hadithmv",
@@ -932,7 +932,6 @@ const STRINGS = {
   colLangAR: { dv: "އަރަބި", en: "Arabic", ar: "العربية" },
   colLangDV: { dv: "ދިވެހި", en: "Dhivehi", ar: "الديفهية" },
   colLangEN: { dv: "އިނގިރޭސި", en: "English", ar: "الإنجليزية" },
-
 };
 
 /**

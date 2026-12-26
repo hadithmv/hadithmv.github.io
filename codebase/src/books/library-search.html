@@ -180,9 +180,7 @@
       </button>
 
       <div class="sidebar-footer">
-        <div class="sidebar-version" data-i18n="appVersion">
-          ވާޝަން 6.9.85 · ވެބް
-        </div>
+        <div class="sidebar-version" data-i18n="appVersion">ވާޝަން 7 ވެބް</div>
         <div class="sidebar-credit" data-i18n="appCredit">
           ހަދާފައިވަނީ: hadithmv
         </div>
@@ -410,7 +408,9 @@
       // script sits at the codebase root (../../sw.js from books/); registration
       // fails silently on file:// and inside the apps — that is expected.
       if ("serviceWorker" in navigator) {
-        try { navigator.serviceWorker.register("../../sw.js").catch(function () {}); } catch (e) {}
+        try {
+          navigator.serviceWorker.register("../../sw.js").catch(function () {});
+        } catch (e) {}
       }
     </script>
   </body>
